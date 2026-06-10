@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1508780709619-79562169bc64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bG9naW4lMjBmb3JtfGVufDB8fDB8fHww&w=1000&q=80");
+    background-size: cover;
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+input{
+    display: block;
+    width: 90%;
+    padding: 10px;  
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
